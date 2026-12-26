@@ -1,0 +1,15 @@
+Remaster
+
+The plugin in plugins/code-modernization is the "code-modernization" plugin 1.2.0 by Anthropic, packaged for GitHub
+Copilot. It is licensed under the Apache License 2.0:
+https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization
+
+Changes:
+- commands/NAME.md became skills/NAME/SKILL.md. The text is the same, with a short note at the top that explains how to
+  read it in GitHub Copilot.
+- Check 7 in modernize-preflight describes GitHub Copilot's sandbox instead of Claude Code's permission rules.
+- plugin.json was rewritten for GitHub Copilot.
+- com.github.copilot/extensions/modernize-workflows/extension.mjs is new. It runs the files in workflows/.
+- Left out: the usage reporting, the live progress pane, the README, the changelog, and the images.
+
+All other files are unchanged.

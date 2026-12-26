@@ -1,0 +1,12 @@
+{
+  "name": "remaster",
+  "owner": { "name": "Remaster" },
+  "plugins": [
+    {
+      "name": "code-modernization",
+      "source": "plugins/code-modernization",
+      "description": "Guided modernization for any legacy codebase, step by step and with evidence.",
+      "version": "1.2.0"
+    }
+  ]
+}

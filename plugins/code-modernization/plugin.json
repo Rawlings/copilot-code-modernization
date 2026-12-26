@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-modernization",
+  "description": "Guided modernization for any legacy codebase: an assessment, an interactive map, the business rules mined from the code, a plan you approve, and an upgrade, rewrite, or rebuild with independent proof that the new code behaves like the old.",
+  "version": "1.2.0",
+  "license": "Apache-2.0"
+}
