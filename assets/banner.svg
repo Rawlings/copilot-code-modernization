@@ -12,6 +12,6 @@
     <rect x="150" y="244" width="220" height="56" rx="12" fill="none" stroke="#484f58" stroke-width="2"/><text x="260" y="280" fill="#8b949e">legacy/</text>
     <rect x="910" y="244" width="220" height="56" rx="12" fill="none" stroke="#3fe08f" stroke-width="2"/><text x="1020" y="280" fill="#3fe08f">modernized/</text>
     <path d="M394 272 H882" stroke="#2dd4ff" stroke-width="4" stroke-dasharray="14 10" fill="none"/><path d="M870 260 L888 272 L870 284" stroke="#3fe08f" stroke-width="4" fill="none"/>
-    <text x="640" y="256" fill="#c9d1d9" font-size="19">understand · plan · build · prove</text>
+    <text x="640" y="256" fill="#c9d1d9" font-size="19">understand, plan, build, prove</text>
   </g>
 </svg>
