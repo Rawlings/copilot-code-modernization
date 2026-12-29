@@ -1,6 +1,6 @@
 {
-  "name": "remaster",
-  "owner": { "name": "Remaster" },
+  "name": "copilot-code-modernization",
+  "owner": { "name": "Copilot Code Modernization" },
   "plugins": [
     {
       "name": "code-modernization",
